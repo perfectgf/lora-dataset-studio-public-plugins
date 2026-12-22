@@ -153,6 +153,180 @@
             "python_package": "lds_moback",
             "requires": [],
             "schema_version": 2,
+            "version": "1.1.0.1"
+          },
+          "manifest_sha256": "f8aeb5cd4b49eaf338926f7d3a1260986f13cf389e851f4665ec6f01222212e5",
+          "target": "plugins/moback/1.1.0.1.ldsplugin",
+          "price": {
+            "kind": "free"
+          },
+          "published_at": "2026-12-18T17:20:00Z",
+          "changelog": [
+            "Every length up to 241 frames now starts. One length in four was refused with “The clip has fewer readable frames than expected”, for example 5 seconds at 30 fps, even though the clip was fine."
+          ],
+          "presentation": {
+            "schema_version": 1,
+            "images": [
+              {
+                "id": "overview",
+                "target": "media/moback/1.1.0.1/1d952976303396093ef765ad250a7116c84dece65dd88e1106cb73d05142e8e0.png",
+                "width": 992,
+                "height": 573,
+                "alt": "MoBack in LDS Studio showing the source clip and the edited video.",
+                "caption": "Compare the original shot with the relit scene, then save the result as a separate MP4."
+              }
+            ]
+          }
+        },
+        {
+          "manifest": {
+            "api": 1,
+            "author": "lora-dataset-studio",
+            "bundled": false,
+            "compatibility": {
+              "api": "<2,>=1.23",
+              "arch": [
+                "x86_64"
+              ],
+              "lds": ">=2026.11.16.4",
+              "os": [
+                "windows",
+                "linux"
+              ],
+              "python": "<4,>=3.10"
+            },
+            "data_schema": 1,
+            "dependency_versions": {},
+            "description": "Change the background, replace an object or add one to a video. Review editable keyframes and follow the action across short overlapping sections. Keep the original sound and compare the result. Runs locally with ComfyUI, ffmpeg and an NVIDIA GPU. Automatic keyframes use optional FLUX.2 Klein weights under their own license.",
+            "experience": {
+              "entrypoints": [
+                {
+                  "label": "Open MoBack",
+                  "path": "/studio?lane=moback"
+                }
+              ],
+              "setup": {
+                "label": "Prepare MoBack",
+                "path": "/studio?lane=moback"
+              },
+              "setup_hint": "Choose FP8 (about 52 GB) or BF16 (about 80 GB). Use your own edited frames or prepare FLUX.2 Klein 9B (up to 19 GB more). Requires local ComfyUI and a BF16-capable NVIDIA GPU. Use a separate environment for conflicting dependencies.",
+              "surfaces": [
+                "LDS Studio"
+              ]
+            },
+            "frontend": "frontend/index.js",
+            "frontend_styles": [
+              "frontend/styles.css"
+            ],
+            "frontend_workers": [],
+            "guide_ownership": {
+              "chapters": [
+                "moback.guide"
+              ],
+              "sections": [
+                "moback.guide#edit",
+                "moback.guide#objects",
+                "moback.guide#setup"
+              ]
+            },
+            "host_dependencies": {
+              "flask": "==3.1.3",
+              "pillow": "==13.0.0"
+            },
+            "id": "moback",
+            "license": "PolyForm-Noncommercial-1.0.0",
+            "name": "MoBack",
+            "node_packs": [
+              {
+                "classes": [
+                  "MoBackSingleFileLoader",
+                  "MoBackVideoEdit"
+                ],
+                "installation": {
+                  "action": "moback_nodes",
+                  "archive_prefix": "ComfyUI-MoBack-e7057dbb7cc7c87a9c57eff1941dea1ea7c2ca84",
+                  "folder": "ComfyUI-MoBack",
+                  "id": "comfyui.moback",
+                  "requirements": [
+                    "transformers==4.57.6",
+                    "huggingface-hub==0.36.2",
+                    "tokenizers==0.22.2",
+                    "diffusers==0.38.0",
+                    "peft==0.18.1",
+                    "accelerate==1.13.0",
+                    "safetensors==0.8.0",
+                    "av==17.1.0",
+                    "imageio==2.38.0",
+                    "imageio-ffmpeg==0.6.0",
+                    "einops==0.8.2"
+                  ],
+                  "sha256": "1e6b94475fb95d84311a4f7b0087922ac026b6b9b40aec73077871dafd8f395d",
+                  "url": "https://lds.perfectgf.fr/models/tools/1e6b94475fb95d84311a4f7b0087922ac026b6b9b40aec73077871dafd8f395d/ComfyUI-MoBack.zip",
+                  "version": "1.0.1"
+                },
+                "pack": "ComfyUI-MoBack",
+                "search": "comfyui-moback",
+                "url": "https://github.com/ShaoDingBao/ComfyUI-MoBack"
+              }
+            ],
+            "owns": {
+              "help_topics": [
+                "moback.edit",
+                "moback.objects",
+                "moback.setup"
+              ],
+              "install_actions": [
+                "moback_nodes",
+                "moback_support",
+                "moback_query",
+                "moback_qwen",
+                "moback_vae",
+                "moback_high_fp8",
+                "moback_low_fp8",
+                "moback_high_bf16",
+                "moback_low_bf16",
+                "moback_query_preserve_1",
+                "moback_qwen_preserve_1",
+                "moback_qwen_preserve_2",
+                "moback_qwen_preserve_3",
+                "moback_qwen_preserve_4",
+                "moback_vae_preserve_1",
+                "moback_high_fp8_preserve_1",
+                "moback_low_fp8_preserve_1",
+                "moback_high_bf16_preserve_1",
+                "moback_low_bf16_preserve_1",
+                "moback_klein",
+                "moback_klein_preserve_1",
+                "moback_encoder",
+                "moback_encoder_preserve_1",
+                "moback_flux_vae",
+                "moback_flux_vae_preserve_1"
+              ],
+              "job_kinds": [
+                "is_moback",
+                "is_moback_keys",
+                "is_moback_objects"
+              ],
+              "probes": [
+                "moback"
+              ],
+              "whats_new_ids": [
+                "2026-12-18-moback-objects"
+              ]
+            },
+            "permissions": [
+              "comfyui",
+              "filesystem",
+              "gpu",
+              "network"
+            ],
+            "publisher": {
+              "id": "lds",
+              "name": "LDS"
+            },
+            "python_package": "lds_moback",
+            "requires": [],
+            "schema_version": 2,
             "version": "1.1.0"
           },
           "manifest_sha256": "6de64214384c6be2f767ef626e6b5a14b90c542428afa55b5d0cef19e40d177d",
