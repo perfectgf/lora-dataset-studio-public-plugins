@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "id": "panorama_360",
+      "releases": [
+        {
+          "manifest": {
+            "api": 1,
+            "author": "lora-dataset-studio",
+            "bundled": false,
+            "compatibility": {
+              "api": "<2,>=1.23",
+              "arch": [
+                "x86_64",
+                "arm64"
+              ],
+              "lds": ">=2026.11.15",
+              "os": [
+                "windows",
+                "linux",
+                "darwin"
+              ],
+              "python": "<4,>=3.10"
+            },
+            "data_schema": 1,
+            "dependency_versions": {},
+            "description": "Turn a description, up to four photos or both into a 360° panorama you can look around in. Iris-360 makes it on your own ComfyUI, and the file opens in any 360° viewer.",
+            "experience": {
+              "entrypoints": [
+                {
+                  "label": "Open 360° Panorama",
+                  "path": "/panorama-360"
+                }
+              ],
+              "setup": {
+                "label": "Prepare 360° Panorama",
+                "path": "/plugins/panorama_360/settings"
+              },
+              "setup_hint": "Requires a configured ComfyUI 0.27 or newer and an NVIDIA card with 16 GB. The models total about 18.2 GB; the text encoder and VAE are shared with FLUX.2 Klein. Iris-360 is non-commercial.",
+              "surfaces": [
+                "360° Panorama",
+                "Gallery viewer"
+              ]
+            },
+            "frontend": "frontend/index.js",
+            "frontend_styles": [
+              "frontend/styles.css"
+            ],
+            "frontend_workers": [],
+            "guide_ownership": {
+              "chapters": [
+                "panorama_360.guide"
+              ],
+              "sections": [
+                "panorama_360.guide#make-a-panorama",
+                "panorama_360.guide#look-around-and-keep-it",
+                "panorama_360.guide#models"
+              ]
+            },
+            "host_dependencies": {
+              "flask": "==3.1.3",
+              "pillow": "==13.0.0",
+              "requests": "==2.34.2"
+            },
+            "id": "panorama_360",
+            "in_process_requirements": false,
+            "license": "PolyForm-Noncommercial-1.0.0",
+            "models": [],
+            "name": "360° Panorama",
+            "node_packs": [],
+            "owns": {
+              "config_keys_in_shared_sections": {},
+              "config_sections": [],
+              "engines": [],
+              "help_topics": [
+                "panorama-360",
+                "panorama-360-setup"
+              ],
+              "install_actions": [
+                "panorama_360_model",
+                "panorama_360_text_encoder",
+                "panorama_360_vae"
+              ],
+              "install_groups": [
+                "panorama_360"
+              ],
+              "job_kinds": [
+                "is_panorama_360"
+              ],
+              "model_slots": [],
+              "probes": [
+                "panorama_360",
+                "comfyui.panorama_360_missing",
+                "comfyui.panorama_360_invalid"
+              ],
+              "tables": [],
+              "whats_new_ids": [
+                "2026-12-24-panorama-360-gallery-gif"
+              ]
+            },
+            "permissions": [
+              "comfyui",
+              "filesystem",
+              "gpu",
+              "network"
+            ],
+            "publisher": {
+              "id": "lds",
+              "name": "LDS"
+            },
+            "python_package": "lds_panorama_360",
+            "requires": [],
+            "schema_version": 2,
+            "version": "1.1.0"
+          },
+          "manifest_sha256": "8b53f362ca203cd4dbd2b183b548f458c3d547656bc3de2ff7a0cb38b93d4b76",
+          "target": "plugins/panorama_360/1.1.0.ldsplugin",
+          "price": {
+            "kind": "free"
+          },
+          "published_at": "2026-12-24T06:55:00Z",
+          "changelog": [
+            "With an up-to-date LDS, each finished panorama appears in the Gallery by itself. Those you already made join it after the next start.",
+            "Under a Gallery picture, 360° Panorama makes it the first photo of a new panorama. Under a panorama, Look around opens it there.",
+            "Download GIF saves one full turn of a panorama, in a loop, under 10 MB."
+          ],
+          "presentation": {
+            "schema_version": 1,
+            "images": [
+              {
+                "id": "overview",
+                "target": "media/panorama_360/1.1.0/c84677fb3e48e17d2f29e0732c67b9441d12dd825cabb8a89ccf2d735def577e.png",
+                "width": 1024,
+                "height": 944,
+                "alt": "The 360° Panorama page: a written description of an alpine lake and the panorama made from it.",
+                "caption": "Describe a place, add photos of it, or both. Then drag to look around in the panorama."
+              }
+            ]
+          }
+        },
+        {
+          "manifest": {
+            "api": 1,
+            "author": "lora-dataset-studio",
+            "bundled": false,
+            "compatibility": {
+              "api": "<2,>=1.23",
+              "arch": [
+                "x86_64",
+                "arm64"
+              ],
+              "lds": ">=2026.11.15",
+              "os": [
+                "windows",
+                "linux",
+                "darwin"
+              ],
+              "python": "<4,>=3.10"
+            },
+            "data_schema": 1,
+            "dependency_versions": {},
+            "description": "Turn a description, up to four photos or both into a 360° panorama you can look around in. Iris-360 makes it on your own ComfyUI, and the file opens in any 360° viewer.",
+            "experience": {
+              "entrypoints": [
+                {
+                  "label": "Open 360° Panorama",
+                  "path": "/panorama-360"
+                }
+              ],
+              "setup": {
+                "label": "Prepare 360° Panorama",
+                "path": "/plugins/panorama_360/settings"
+              },
+              "setup_hint": "Requires a configured ComfyUI 0.27 or newer and an NVIDIA card with 16 GB. The models total about 18.2 GB; the text encoder and VAE are shared with FLUX.2 Klein. Iris-360 is non-commercial.",
+              "surfaces": [
+                "360° Panorama"
+              ]
+            },
+            "frontend": "frontend/index.js",
+            "frontend_styles": [
+              "frontend/styles.css"
+            ],
+            "frontend_workers": [],
+            "guide_ownership": {
+              "chapters": [
+                "panorama_360.guide"
+              ],
+              "sections": [
+                "panorama_360.guide#make-a-panorama",
+                "panorama_360.guide#look-around-and-keep-it",
+                "panorama_360.guide#models"
+              ]
+            },
+            "host_dependencies": {
+              "flask": "==3.1.3",
+              "pillow": "==13.0.0",
+              "requests": "==2.34.2"
+            },
+            "id": "panorama_360",
+            "in_process_requirements": false,
+            "license": "PolyForm-Noncommercial-1.0.0",
+            "models": [],
+            "name": "360° Panorama",
+            "node_packs": [],
+            "owns": {
+              "config_keys_in_shared_sections": {},
+              "config_sections": [],
+              "engines": [],
+              "help_topics": [
+                "panorama-360",
+                "panorama-360-setup"
+              ],
+              "install_actions": [
+                "panorama_360_model",
+                "panorama_360_text_encoder",
+                "panorama_360_vae"
+              ],
+              "install_groups": [
+                "panorama_360"
+              ],
+              "job_kinds": [
+                "is_panorama_360"
+              ],
+              "model_slots": [],
+              "probes": [
+                "panorama_360",
+                "comfyui.panorama_360_missing",
+                "comfyui.panorama_360_invalid"
+              ],
+              "tables": [],
+              "whats_new_ids": []
+            },
+            "permissions": [
+              "comfyui",
+              "filesystem",
+              "gpu",
+              "network"
+            ],
+            "publisher": {
+              "id": "lds",
+              "name": "LDS"
+            },
+            "python_package": "lds_panorama_360",
+            "requires": [],
+            "schema_version": 2,
+            "version": "1.0.0"
+          },
+          "manifest_sha256": "0e58be8aaaa42f95fdd7d4e49bcf784971e78b67b113c8dd7f004b4175a45ebd",
+          "target": "plugins/panorama_360/1.0.0.ldsplugin",
+          "price": {
+            "kind": "free"
+          },
+          "published_at": "2026-12-22T21:04:00Z",
+          "changelog": [
+            "Turn a description, up to four photos of a place or both into a 360° panorama, and look around in it on the page.",
+            "Install the models in one click: Iris-360 Fast, its text encoder and its VAE, 18.2 GB in all. Files you already have for FLUX.2 Klein 9B are reused.",
+            "Download each panorama as a file that 360° viewers open as a full sphere."
+          ],
+          "presentation": {
+            "schema_version": 1,
+            "images": [
+              {
+                "id": "overview",
+                "target": "media/panorama_360/1.0.0/c84677fb3e48e17d2f29e0732c67b9441d12dd825cabb8a89ccf2d735def577e.png",
+                "width": 1024,
+                "height": 944,
+                "alt": "The 360° Panorama page: a written description of an alpine lake and the panorama made from it.",
+                "caption": "Describe a place, add photos of it, or both. Then drag to look around in the panorama."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
